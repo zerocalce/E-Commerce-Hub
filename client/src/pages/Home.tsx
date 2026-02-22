@@ -1,4 +1,4 @@
-import { ChevronDown, Search, ShoppingCart, Heart } from "lucide-react";
+import { ChevronDown, Search, ShoppingCart, Heart, LogOut } from "lucide-react";
 import { Sidebar } from "@/components/Sidebar";
 
 export default function Home() {
