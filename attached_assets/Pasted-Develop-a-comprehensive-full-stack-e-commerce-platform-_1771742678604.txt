@@ -1,0 +1,61 @@
+Develop a comprehensive full-stack e-commerce platform with the following specifications:
+
+**Frontend Requirements (React):**
+- Build a responsive, mobile-first user interface with product catalog, shopping cart, user authentication, and order management
+- Implement product search, filtering, and sorting functionality
+- Create a seamless checkout flow with cart persistence and guest checkout options
+- Develop user account pages for profile management, order history, and saved addresses
+- Ensure cross-browser compatibility and implement progressive web app (PWA) features
+- Integrate Stripe payment elements for secure payment processing
+- Implement real-time inventory updates and product availability indicators
+
+**Backend Requirements (Node.js):**
+- Design and implement RESTful API architecture with proper error handling and validation
+- Create authentication system with JWT tokens and role-based access control (customer, admin)
+- Develop product management endpoints for CRUD operations with image upload capabilities
+- Implement shopping cart logic with session management and database persistence
+- Build order processing workflow including inventory management and status tracking
+- Integrate Stripe API for payment processing, webhooks, and refund handling
+- Implement email notifications for order confirmations, shipping updates, and password resets
+- Add comprehensive logging and monitoring capabilities
+
+**Database Requirements (MongoDB):**
+- Design optimized database schema for products, users, orders, and inventory
+- Implement data validation and indexing for performance optimization
+- Create aggregation pipelines for analytics and reporting
+- Set up database backup and disaster recovery procedures
+- Implement data migration scripts for initial product catalog setup
+
+**Admin Dashboard Features:**
+- Create secure admin authentication with two-factor authentication
+- Build product management interface with bulk upload capabilities
+- Implement order management system with status updates and fulfillment tracking
+- Develop customer management tools with communication features
+- Create analytics dashboard with sales reports, revenue tracking, and inventory alerts
+- Implement content management for homepage banners, promotions, and SEO metadata
+- Add user role management and activity logging for audit trails
+
+**Security and Performance Requirements:**
+- Implement HTTPS everywhere with SSL certificates
+- Add rate limiting and DDoS protection
+- Ensure PCI DSS compliance for payment processing
+- Optimize database queries and implement caching strategies
+- Implement image optimization and CDN integration
+- Add input sanitization and SQL injection prevention
+- Create comprehensive API documentation with Swagger/OpenAPI
+
+**Testing and Deployment:**
+- Write unit tests for all API endpoints with minimum 80% code coverage
+- Implement integration tests for payment workflows and critical user journeys
+- Set up CI/CD pipeline for automated testing and deployment
+- Configure staging and production environments with environment-specific configurations
+- Implement health checks and monitoring with alerting systems
+- Create deployment documentation and rollback procedures
+
+**Deliverables:**
+- Complete source code with detailed README and setup instructions
+- API documentation with example requests and responses
+- Database schema documentation and migration scripts
+- Admin user manual and customer-facing help documentation
+- Performance testing reports and security audit results
+- Deployment scripts and infrastructure configuration files
